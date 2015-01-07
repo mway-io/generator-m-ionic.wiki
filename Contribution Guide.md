@@ -22,13 +22,13 @@ Once you issue a pull-request, we'll work with you until your changes can be mer
 - make only necessary changes, that belong to a specific issue. If you're working on several issues, create several pull-requests.
 - write test whenever you can!
 
-# Getting your hands dirty (the actual guide)
+# Getting your hands dirty
 
 1. [fork](https://github.com/mwaylabs/generator-m/fork) our repository [ [github help](https://help.github.com/articles/fork-a-repo/) ]
 1. clone your fork
 1. navigate to your local clone
 1. create an issue branch
-1. run `gulp watch` which will automatically run your tests while you make changes
+1. run `gulp watch` to automatically run the tests as you make changes
 1. or run `npm test` to run the tests only one time
 
 # more
