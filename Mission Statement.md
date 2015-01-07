@@ -33,6 +33,9 @@ Building enterprise mobile apps can be a challenge. The generator helps developi
   - e.g. ratchet releases - https://github.com/twbs/ratchet/releases 
   - e.g. yeoman generator releases- https://github.com/yeoman/generator/releases
   - e.g. yeoman generator labels - https://github.com/yeoman/generator/labels
+- well defined contriubtion
+  - https://github.com/mozilla/localForage/blob/master/CONTRIBUTING.md
+  - https://github.com/yeoman/yeoman/blob/master/contributing.md
 
 ## Want to contribute?
 Start by reading our:
