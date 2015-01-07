@@ -1,7 +1,7 @@
 # Why we built the generator
 Building enterprise mobile apps can be a challenge. The generator helps developing faster and more reliably by improving efficiency, quality, standardisation, structure, project hand-overs, scalability and other attributes of our projects. In this we try to be purpose-agnostic (building enterprise mobile apps quickly and reliable!) not technology-agnostic (always use the latest tech!).
 
-## Use for
+### Use for
 - projects
 - workshops
 - prototyping
