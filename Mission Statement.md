@@ -28,3 +28,9 @@ Building enterprise mobile apps can be a challenge. The generator helps developi
 ### Gain knowledge
 - develop knowledge to make ourselves valuable contributors to components we use: cordova, ionic, etc.
 
+## Want to contribute?
+Start by reading our:
+1. [Mission Statement](https://github.com/mwaylabs/generator-m/wiki/Mission-Statement)
+1. [Dev Process & Guidelines](https://github.com/mwaylabs/generator-m/wiki/Dev-Process-&-Guidelines)
+1. [Contribution Guide](https://github.com/mwaylabs/generator-m/wiki/Contribution-Guide)
+
