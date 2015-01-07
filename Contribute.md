@@ -1,8 +1,8 @@
 # Before you start
-Make sure you've read our:
+Make *sure* you've read our:
 
-1. Manifest
-1. Dev Process & Guidelines
+1. [Manifest](https://github.com/mwaylabs/generator-m/wiki/Manifest)
+1. [Dev Process & Guidelines](https://github.com/mwaylabs/generator-m/wiki/Dev-Process-&-Guidelines)
 
 # Getting started
 
