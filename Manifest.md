@@ -1,4 +1,4 @@
-# Why we built the generator
+## Why we build the generator
 Building enterprise mobile apps can be a challenge. The generator helps developing faster and more reliably by improving efficiency, quality, standardisation, structure, project hand-overs, scalability and other attributes of our projects. In this we try to be purpose-agnostic (building enterprise mobile apps quickly and reliable!) not technology-agnostic (always use the latest tech!).
 
 ### Use for
@@ -6,7 +6,7 @@ Building enterprise mobile apps can be a challenge. The generator helps developi
 - workshops
 - prototyping
 
-## Why not any other solution like ionic CLI, generator-cordova, generator-cordova-angular?
+### Why not any other solution like ionic CLI, generator-cordova, generator-cordova-angular?
 - more flexibile
   - ionic support
   - gulp as task runner  
@@ -16,15 +16,15 @@ Building enterprise mobile apps can be a challenge. The generator helps developi
   - fit nicely in node, npm, bower, yeoman, cordova, ... ecosystem  
   - enable and educate users about standard tools out there: cordova, cordova cli, gulp, angular, ionic, ...
 
-# Other goals
+## Other goals
 
-## Manifest knowledge in code
+### Manifest knowledge in code
 - enforce standards, best practices, knowledge, experience, ideas, bug-fixes, ...
   - e.g. solve problems once and not on a per project basis
 
-## Share knowledge
+### Share knowledge
 - leverage know-how across the team and the open source community to gain new contributors
 
-## Gain knowledge
+### Gain knowledge
 - develop knowledge to make ourselves valuable contributors to components we use: cordova, ionic, etc.
 
