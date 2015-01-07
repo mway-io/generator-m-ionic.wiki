@@ -1,5 +1,5 @@
 # Before you start
-Make *sure* you've read our:
+Make sure you've read our:
 
 1. [Mission Statement](https://github.com/mwaylabs/generator-m/wiki/Mission-Statement)
 1. [Dev Process & Guidelines](https://github.com/mwaylabs/generator-m/wiki/Dev-Process-&-Guidelines)
