@@ -28,6 +28,12 @@ Building enterprise mobile apps can be a challenge. The generator helps developi
 ### Gain knowledge
 - develop knowledge to make ourselves valuable contributors to components we use: cordova, ionic, etc.
 
+### Keep it simple and keep it clean
+keep everything as simple as possible to minimise maintenance and maximise stability. This means for now we will not include changes that solve project specific problems or any features that are only needed in rare cases. We need to keep our code base simple, clean and adherent to our mission statement in order to increase stability and keep maintenance as low as possible. In the past we ran into issues with minor features that ended up costing us a lot of time. Thus:
+
+- no unnecessary functionality (e.g #98)
+- think about maintenance & impact before adding features (e.g #90, #80, #75) especially when it's hard to automate tests (gulp tasks for instance)
+
 ### Clean github project
 - proper changelogs, roadmaps, versioning, labels
   - e.g. ratchet releases - https://github.com/twbs/ratchet/releases 
