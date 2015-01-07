@@ -1,7 +1,7 @@
 # Before you start
 Make *sure* you've read our:
 
-1. [Manifest](https://github.com/mwaylabs/generator-m/wiki/Manifest)
+1. [Mission Statement](https://github.com/mwaylabs/generator-m/wiki/Mission-Statement)
 1. [Dev Process & Guidelines](https://github.com/mwaylabs/generator-m/wiki/Dev-Process-&-Guidelines)
 
 # Getting started
