@@ -1,8 +1,6 @@
 # Before you start
 Make sure you've read our [Mission Statement](https://github.com/mwaylabs/generator-m/wiki/Mission-Statement)!
 
-# What's important to us
-
 ## Code is a team effort, talk to us!
 Unless you're fixing a minor issue (typo, one-liner, small config, ...) **talk to us** before getting your hands dirty. We'd hate to see you investing a lot of time only to find out that you built something that we don't want or don't need.
 The best way to get us aboard is the following:
