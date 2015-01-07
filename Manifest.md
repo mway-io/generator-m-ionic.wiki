@@ -1,0 +1,28 @@
+- purpose-agnostic, not technology-agnostic 
+  - fit nicely in node, npm, bower, yeoman, cordova, ... ecosystem
+  - develop knowledge to contribute to cordova, ionic, etc...
+- enforce standards/best practices/ collect knowledge, experience from our projects -> manifest in code
+- improve: efficiency, quality, standardization, structure, project hand-overs, scalability -> excellence
+  - solve problems once and not on a per project basis
+  - leverage know-how across the team 
+- use for: projects, workshops, prototyping
+  - quick prototyping
+    - separate generator / specific prototyping functionality 
+    - standard ionic layout
+    - offline data / sample data 
+- why
+  - more flexibility, control
+    - select components: don’t use ionic bundle, own gulp file, ngannotate, ...
+    - project specific cordova version
+  - don't reinvent the wheel, repackage, redistribute
+    - enable and educate users about standard tools out there: cordova, gulp, angular, ionic, ...
+    - cordova cli - http://cordova.apache.org/docs/en/3.5.0/guide_cli_index.md.html
+      - platform guides etc... - http://cordova.apache.org/docs/en/3.3.0/guide_platforms_ios_index.md.html#iOS%20Platform%20Guide
+- other popular projects:
+  - ionic cli
+  - appgyver - http://www.appgyver.com/
+  - cordova cli
+  - generator-angular - https://github.com/yeoman/generator-angular
+  - generator-gulp-webapp - https://github.com/yeoman/generator-gulp-webapp
+  - generator-ionic - https://github.com/diegonetto/generator-ionic
+  - generator-gulp-angular - https://github.com/Swiip/generator-gulp-angular 
