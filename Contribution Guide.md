@@ -17,10 +17,10 @@ If you're a new contributor or just having trouble getting some feature to work 
 ## Pull-requests
 Once you issue a pull-request, we'll work with you until your changes can be merged
 
-- briefly explain what you did and link issue
-- create only a few and logical commits with brief and precise commit messages
-- make only necessary changes, that belong to a specific issue. If you're working on several issues, create several pull-requests.
-- write test whenever you can!
+- briefly **explain** what you did and link issue
+- create only a **few and logical commits** with brief and precise commit messages
+- make **only necessary changes**, that belong to a specific issue. If you're working on several issues, create several pull-requests.
+- **write test** whenever you can!
 
 # Getting your hands dirty
 
