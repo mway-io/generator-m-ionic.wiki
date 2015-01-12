@@ -1,0 +1,1 @@
+No content here yet. Please create a new [issue](https://github.com/mwaylabs/generator-m/issues/new) if you're experiencing difficulties!
