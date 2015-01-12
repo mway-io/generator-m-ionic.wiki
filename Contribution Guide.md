@@ -1,8 +1,11 @@
 # Before you start
 Make sure you've read our [Mission Statement](https://github.com/mwaylabs/generator-m/wiki/Mission-Statement)!
 
+## Thank you
+At first. Thank you for trying to make valuable contributions to help us improve the generator. It's people like you who make the whole open source community what it is! <3.
+
 ## Code is a team effort, talk to us!
-Unless you're fixing a minor issue (typo, one-liner, small config, ...) **talk to us** before getting your hands dirty. We'd hate to see you investing a lot of time only to find out that you built something that we don't want or don't need.
+Unless you're fixing a minor issue (typo, one-liner, small config, ...) please **talk to us** before starting to code right away. We'd hate to see you investing a lot of time only to find out that you built something that we don't want or don't need.
 The best way to get us aboard is the following:
 
 1. have a good and precise **idea**
@@ -30,13 +33,12 @@ Once you issue a pull-request, we'll work with you until your changes can be mer
 1. create an issue branch
 1. run `gulp watch` to automatically run the tests as you make changes
 1. or run `npm test` to run the tests only one time
+1. submit your pull-request
 
-# more
-Write a small guide that helps willing contributors to get started and deliver useful pull-requests:
-touch on:
+**gulp watch** or **npm test**
+will perform jshint and jscs checks, tests are run and istanbul for code coverage. The results are printed to the terminal. Detailed information on code coverage on every file can be found in `coverage/lcov-report/index.html`.
+Please make sure your code is compliant and code coverage is as high as possible. Your pull-request will be built using travis and the reports will be shown in the pull-request.
 
-jscs
-travis
-tests
-... Good example: localforage - https://github.com/mozilla/localForage/blob/master/CONTRIBUTING.md
-related: #94 update strategy for bower / npm
+
+# Inspiration
+This guide was inspired by the localForage contribution guide: https://github.com/mozilla/localForage/blob/master/CONTRIBUTING.md
