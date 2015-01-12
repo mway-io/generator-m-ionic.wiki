@@ -11,7 +11,7 @@ Building enterprise mobile apps can be a challenge. The generator helps developi
   - ionic support
   - gulp as task runner  
   - select components: don’t use ionic bundle, own gulp file, ngannotate, ...
-  - project specific cordova version
+  - project specific cordova installation (don't use globally installed version)
 - don't reinvent the wheel rather repackage and redistribute
   - fit nicely in node, npm, bower, yeoman, cordova, ... ecosystem  
   - enable and educate users about standard tools out there: cordova, cordova cli, gulp, angular, ionic, ...
