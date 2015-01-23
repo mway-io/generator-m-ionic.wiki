@@ -41,4 +41,6 @@ Please make sure your code is compliant and code coverage is as high as possible
 
 
 # Inspiration
-This guide was inspired by the localForage contribution guide: https://github.com/mozilla/localForage/blob/master/CONTRIBUTING.md
+This guide was inspired by
+- the localForage contribution guide - https://github.com/mozilla/localForage/blob/master/CONTRIBUTING.md
+- the yeoman contribution guide - http://yeoman.io/contributing/pull-request.html
