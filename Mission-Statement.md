@@ -43,6 +43,12 @@ keep everything as simple as possible to minimise maintenance and maximise stabi
   - https://github.com/mozilla/localForage/blob/master/CONTRIBUTING.md
   - https://github.com/yeoman/yeoman/blob/master/contributing.md
 
+## Inspiration
+- generator-gulp-angular - https://github.com/Swiip/generator-gulp-angular
+- generator-gulp-webapp – https://github.com/yeoman/generator-gulp-webapp
+- generator-angular - https://github.com/yeoman/generator-angular
+- generator-node-gulp -https://github.com/youngmountain/generator-node-gulp
+
 ## Want to contribute?
 Start by reading our:
 
