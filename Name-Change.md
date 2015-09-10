@@ -1,4 +1,5 @@
 # Generator-M(-Ionic): HTML5 mobile app development evolved
+
 Almost a year ago, ditching development of our own mobile framework lead to the genesis of [Generator-M](https://github.com/mwaylabs/generator-m) - our advanced open-source generator for HTML5 mobile apps. Since then it's been receiving increasing support from the community and we are enjoying very much to see it grow. Today we're announcing a new feature-packed version `1.3.0` and a new name for the project: namely [Generator-M-Ionic](https://github.com/mwaylabs/generator-m-ionic). Find out why we think the new name better reflects the direction our generator is heading into and why it should be your first choice for professional HTML5 mobile app development with Ionic.
 
 ## What's the generator?
@@ -15,7 +16,7 @@ After silently developing the first couple of version of Generator-M mainly as a
 
 Besides profiting ourselves from the more express development workflow the generator endorses, in passing we also realized it made us more valuable contributors to the open source community. In turn, this not just made us better developers but also more attractive and successful as a company. Embracing what's already there and building on top of that, made us more powerful and efficient rather than letting us fall prey to a culture of *not invented here (NIH)* and *yet another framework syndrome (YAFS)* with which we were finding ourselves reinventing the wheel on various occasions. A great article on why you should rather contribute than reinvent was published on [medium](https://medium.com/@tastejs/yet-another-framework-syndrome-yafs-cf5f694ee070) by Addy Osmani, Sindre Sorhus, Pascal Hartig, Stephen Sawchuk and Colin Eberhardt. If you haven't read it, I highly recommend it!
 
-This philosophy still is a driving factor in the development of the generator and impacts nearly each and every one of our decisions on that matter. You'll see how, when we are comparing our generator to some of the alternatives which are out there, in a new blog article which will be released in a couple of days.
+This philosophy still is a driving factor in the development of the generator and impacts nearly each and every one of our decisions on that matter. You'll see how, when we are comparing our generator to some of the alternatives which are out there, in a [new blog article](https://github.com/mwaylabs/generator-m-ionic/wiki/Why-the-generator%3F) which will be released in a couple of days.
 
 ## Where are we now?
 Since the release of version `1.0.0` we've been able to gain a lot of new insights through  feedback from the community and by heavily working with Generator-M ourselves. All this valuable experience shaped the development of the generator and besides giving it more features, added to a more and more concise and professional workflow.
@@ -39,7 +40,7 @@ Version `1.3.0` brought substantial improvements, for a full list refer to the [
   - once set up, two commands suffice and you have a working app running on your phone or browser: type `yo m-ionic` and `gulp watch` to run in the browser
   - for a quick first impression check out our [demo repository](https://github.com/mwaylabs/generator-m-ionic-demo)
 1. plugs together all the great and established web dev technologies
-  - introduces you to the ecosystem and enables you to use it (instead of hiding it from you, more on that in our next blog article)
+  - introduces you to the ecosystem and enables you to use it (instead of hiding it from you, more on that in our [next blog article](https://github.com/mwaylabs/generator-m-ionic/wiki/Why-the-generator%3F).
 1. maintained by us and we use it every day, so it's not going to disappear. Thus:
   - stays up to date with the most recent developments of the ecosystem - check out our [dependencies](https://david-dm.org/mwaylabs/generator-m-ionic)!
   - we pay close attention to quality and the generator is extensively [tested](https://github.com/mwaylabs/generator-m-ionic/tree/master/test) with [mocha](https://mochajs.org/) and has [97% code coverage](https://coveralls.io/github/mwaylabs/generator-m-ionic) while adhering to our [ESLint](http://eslint.org/) JavaScript [style checks](https://github.com/mwaylabs/generator-m-ionic/blob/master/.eslintrc)
@@ -68,6 +69,6 @@ We still have many more [features and ideas](https://github.com/mwaylabs/generat
 
 If you want to get involved in the process or want to give Generator-M-Ionic a try our [Github repository](https://github.com/mwaylabs/generator-m-ionic) or our [Gitter chatroom](https://gitter.im/mwaylabs/generator-m-ionic) are the best places to start!
 
-Stay tuned for next week's article which will dive into a comparison of Generator-M-Ionic and similar tools and give more insights behind the reasons why we started to develop the generator in the first place.
+Stay tuned for [next week's article](https://github.com/mwaylabs/generator-m-ionic/wiki/Why-the-generator%3F) which will dive into a comparison of Generator-M-Ionic and similar tools and give more insights behind the reasons why we started to develop the generator in the first place.
 
 Happy coding and see you next week!
