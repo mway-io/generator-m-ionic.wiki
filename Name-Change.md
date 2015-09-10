@@ -46,7 +46,7 @@ Version `1.3.0` brought substantial improvements, for a full list refer to the [
   - we pay close attention to quality and the generator is extensively [tested](https://github.com/mwaylabs/generator-m/tree/master/test) with [mocha](https://mochajs.org/) and has [97% code coverage](https://coveralls.io/github/mwaylabs/generator-m) while adhering to our [ESLint](http://eslint.org/) JavaScript [style checks](https://github.com/mwaylabs/generator-m/blob/master/.eslintrc)
   - since we use it as a production tool, you don't have to fear hasty and uneducated changes, while we do try to keep up with the latest development, we only do so if there's a good reason and after having thoroughly considered the change. For example our latest release made a switch from other technologies to [ESLint](http://eslint.org/) and [Browsersync](http://www.browsersync.io/) but there are [good reasons](https://github.com/mwaylabs/generator-m/releases) for it and the upgrade cost is marginal
 1. has a growing and active community and user base
-  - earlier this week we reached [more than 700 downloads](https://github.com/mwaylabs/generator-m#generator-m) in the last month via [npm](https://www.npmjs.com/)
+  - earlier this week we reached [more than 800 downloads](https://github.com/mwaylabs/generator-m#generator-m) in the last month via [npm](https://www.npmjs.com/)
   - there's a growing number of contributions in issues, discussions and pull requests
   - in an average two weeks, the repository has roughly 400 visitors and about 2,800 views
   - Github stars? - [See for yourself](https://github.com/mwaylabs/generator-m/stargazers).
